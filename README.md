@@ -245,3 +245,5 @@ loaders, disjoint-split determinism, PDF page preservation, backend honesty.
 
 **Status:** Phase 1 ✅ complete. Phases 2–5 pending approval. Hosted hf-inference removal executes in Phase 2 (datasets/history/token preserved).
 
+#   E d u A g e n t - A R  
+ 
